@@ -41,7 +41,7 @@ Ce qui donne :
 
 Pour la redaction des mails il est possible d'utiliser un editeur markdown tel que Remarkable ou Retext (dispo sur linux et windows) qui dispose d'un apercu en direct du rendu final du texte et la possibilite d'inserer via le menu les differentes balises.
 
-Il existe aussi des editeurs en ligne qui disposent des memes options comme [celui-ci](https://stackedit.io/app) 
+Il existe aussi des editeurs en ligne qui disposent les memes options comme [celui-ci.](https://stackedit.io/app) 
 
 
 ## Exemples 
