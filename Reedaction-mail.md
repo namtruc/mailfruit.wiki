@@ -48,7 +48,7 @@ Il existe aussi des editeurs en ligne qui disposent les memes options comme [cel
 
 Penser a mettre retour a la ligne...   
 Deux fichiers concernant le markdown sont disponibles dans le dossier **Samples**
-- mail.md qui est un exemple de redaction d'un mail complet en html
+- mail.md qui est un exemple de redaction d'un mail complet
 - markdown.md qui est un rappel de toutes les balises necessaires ainsi que plusieurs exemples d'emoji
 
 ## Exportation en html
