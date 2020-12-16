@@ -62,4 +62,5 @@ exemples :
 ***
 Attention a bien mettre un espace entre la notation et le mot qui suit pour les listes et les titres (`* toto`, `# Titre` et non pas `*toto`,`#Titre`)
 ***
-References exte
+Une description plus exhaustive de la syntaxe est disponible ici (en anglais) :  
+https://www.markdownguide.org/basic-syntax/
