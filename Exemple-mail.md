@@ -13,8 +13,7 @@
 >#### Rappels IMPORTANT :
 >
 >* Commander maintenant les **Ananas** à la **PIÈCE**
->
->* Chirimoya, avocat, et mangue qui sont indiqués  **ÉCO** (économique) sont susceptibles d'être abimés, très mûrs... (**Aucun SAV<br>ne sera pris en compte sur ces produits**).
+>* Chirimoya, avocat, et mangue qui sont indiqués  **ÉCO** (économique) sont susceptibles d'être abimés, très mûrs... (**Aucun SAV ne sera pris en compte sur ces produits**).
 >
 >Merci de bien communiquer ces infos à votre groupe afin d'éviter toutes mauvaises surprise à la livraison.
 >
@@ -29,8 +28,7 @@
 >* [https://fruitstock.eu/newsletter/](https://fruitstock.eu/newsletter/)  
 >  
 >✨Bon dimanche ! 🙏💖✨    
->
->Anne-Cécile
+
 
 ***
 ***
@@ -50,7 +48,7 @@
 >
 >`#### Rappels IMPORTANT :`
 >
->`*` Commander maintenant les `**Ananas**` à la `**PIÈCE**`
+>`*` Commander maintenant les `**Ananas**` à la `**PIÈCE**`   
 >`*` Chirimoya, avocat, et mangue qui sont indiqués  `**ÉCO**` (économique) sont susceptibles d'être abimés, très mûrs... (`**Aucun SAV ne sera pris en compte sur ces produits**`).
 >
 >Merci de bien communiquer ces infos à votre groupe afin d'éviter toutes mauvaises surprise à la livraison.
@@ -66,5 +64,3 @@
 >`* [https://fruitstock.eu/newsletter/](https://fruitstock.eu/newsletter/)`
 >
 >✨Bon dimanche ! 🙏💖✨
->
->Anne-Cécile
