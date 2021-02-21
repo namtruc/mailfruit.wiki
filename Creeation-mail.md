@@ -11,14 +11,14 @@ Voir [cette page](https://github.com/namtruc/mailfruit/wiki/Notation-Markdown) p
 
 Ce programme est écrit pour prendre en compte 2 variables a modifier dans le texte du mail, le prénom et le lien catalogue.
 Ces 2 variables devront être indiquées **exactement**  avec ces termes :
-> terme 1
->  terme 2
+> variable1
+>  variable2
 
 Exemple :
 
-> Salut terme 1,    
+> Salut variable1,    
 > voila le lien du catalogue :    
-> terme 2 
+> variable2 
 
 ## Nom
 
