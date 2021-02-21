@@ -1,6 +1,6 @@
 ## Format
 Le mail doit être un fichier au format HTML. 
-Pour la création de ce fichier les convertions automatiques ne sont plus acceptées, la rédaction devra se faire directement au format html ou via le format markdown.
+Pour la création de ce fichier les conversions automatiques ne sont plus acceptées, la rédaction devra se faire directement au format html ou via le format markdown.
 
 Voir [cette page](https://github.com/namtruc/mailfruit/wiki/Notation-Markdown) pour plus d'explications.
 
