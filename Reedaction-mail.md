@@ -48,7 +48,7 @@ Il existe aussi des editeurs en ligne qui disposent les memes options comme [cel
 
 ## Exemples 
 
-Penser a mettre retour a la ligne...   
+
 Deux fichiers concernant le markdown sont disponibles dans le dossier **Samples**
 - mail.md qui est un exemple de redaction d'un mail complet
 - markdown.md qui est un rappel de toutes les balises necessaires ainsi que plusieurs exemples d'emoji
@@ -60,6 +60,11 @@ Ces 2 variables devront être indiquées **exactement**  avec ces termes :
 > variable1
 >  variable2
 
+Exemple :
+
+> Salut variable1,    
+> voila le lien du catalogue :    
+> variable2 
 
 ## Exportation en html
 
