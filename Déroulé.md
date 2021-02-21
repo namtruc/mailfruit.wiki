@@ -1,4 +1,4 @@
-Le fichier main.py devra être lancé.
+Le fichier main.py devra être lancé.  
 Les 3 étapes doivent être lancés dans l'ordre
 
 Il est nécessaire d'avoir :
