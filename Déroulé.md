@@ -20,6 +20,6 @@ Le fichier envoi est mis a jour au fur et a mesure de l'upload avec les liens de
 
 ### Envoi des mails
 
-Préparer le mail au format html et le fichier envoi complété.
-Un essai sur son adresse mail est possible.
+Préparer le mail au format html et le fichier envoi complété.  
+Un essai sur son adresse mail est possible.  
 Un fichier récapitulatif est créé après les envois.  
