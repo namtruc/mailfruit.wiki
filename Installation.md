@@ -3,6 +3,10 @@
 * Taper
 `pip install -r requirement.txt` 
 
+### Fichier manquant
+
+le fichier config.py comprenant les mdp est a rajouter manuellement
+
 #### Lancer le script
 
 Un double-clique sur le script suffit à le lancer dans des conditions normales.
